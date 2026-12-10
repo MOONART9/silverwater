@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מי כסף קולואידים מכסף טהור 99.99% | Silver Water</title>
+<meta name="description" content="מי כסף קולואידים מכסף טהור 99.99%, מוכנים בחיפה על ידי קרן ושמעון פלר. בקבוקים, ספריי וטפטפת, עם ליווי אישי. הכירו את הסיפור והמוצרים.">
+<link rel="canonical" href="https://www.silverwater.co.il/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --f:Assistant,-apple-system,"Segoe UI",Arial,sans-serif;
+  --ink:#131313; --ink2:#494949; --white:#fff; --pale:#F8F8FA; --silver:#D8D8D8; --silver-d:#A1A1A1;
+  --teal:#2587A2; --teal-h:#41B3CA;
+  --line:rgba(73,73,73,.3);          /* hairlines: >= 30% */
+  --line-s:rgba(73,73,73,.22);
+  --r-l:28px; --r-m:16px; --r-s:8px;  /* only 3 radii (+ pills) */
+  --pad:clamp(16px,4.4vw,56px);
+  --gap:120px;
+  --brand-grad:linear-gradient(65deg,#A1A1A1,#D8D8D8,#F8F8FA,#A1A1A1,#D8D8D8);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;font-family:var(--f);font-size:18px;line-height:1.7;font-weight:400;color:var(--ink);background:#fff;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{margin:0 0 1em;text-wrap:pretty;max-width:65ch}
+h1,h2,h3{margin:0;font-weight:400}
+ul,ol{margin:0;padding:0;list-style:none}
+bdi,.ltr{unicode-bidi:isolate}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 2*var(--pad));margin-inline:auto}
+section{position:relative;padding-block:var(--gap)}
+section[id]{scroll-margin-top:84px}
+.s-w{--bg:#fff;background:var(--bg)}
+.s-p{--bg:var(--pale);background:var(--bg)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* to-do markers: always visible */
+mark.todo{background:#FFF176;color:#131313;font-weight:700;padding:0 .3em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* headings */
+.t2{font-size:clamp(2.25rem,1.35rem + 2.7vw,3.75rem);font-weight:250;line-height:1.14;letter-spacing:0;text-wrap:balance;color:var(--ink);margin-bottom:.55em}
+.t3{font-size:1.375rem;font-weight:500;line-height:1.35;text-wrap:balance;color:var(--ink);margin-bottom:.45em}
+.lead{font-size:1.1875rem}
+.mut{color:var(--ink2)}
+
+/* single button behaviour: a ripple ring on hover/focus */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 30px;border-radius:999px;font:500 17px/1.2 var(--f);text-decoration:none;color:var(--ink);background:transparent;border:1px solid rgba(19,19,19,.5);cursor:pointer;text-align:center;transition:background-color .35s ease}
+.btn::after{content:"";position:absolute;inset:-1px;border-radius:inherit;border:1px solid var(--teal);opacity:0;pointer-events:none}
+.btn:hover::after,.btn:focus-visible::after{animation:ring .95s ease-out}
+.btn:hover{background-color:rgba(216,216,216,.28)}
+.btn-p{background:var(--brand-grad);border-color:rgba(73,73,73,.4);color:var(--ink)}
+.btn-p:hover{background:var(--brand-grad)}
+.btn-sm{min-height:44px;padding:0 22px;font-size:16px}
+@keyframes ring{0%{inset:-1px;opacity:.75}100%{inset:-12px;opacity:0}}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.tlink{display:inline-block;min-height:44px;padding-block:8px;color:var(--teal);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:rgba(37,135,162,.5)}
+.tlink::after{content:" \2190";text-decoration:none;display:inline-block}
+.tlink:hover{color:#1d6d84;text-decoration-color:currentColor}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .85s ease-out,transform .85s ease-out;transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+
+/* rising waterline between sections */
+.rise{position:absolute;top:-59px;inset-inline:0;width:100%;height:60px;display:block;pointer-events:none;z-index:2}
+.rise .f{fill:var(--bg)}
+.rise .l{fill:none;stroke:rgba(73,73,73,.34);stroke-width:1;vector-effect:non-scaling-stroke}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hd.sc{border-bottom-color:var(--line-s)}
+.hd .in{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:58px;height:58px}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;text-decoration:none;font-weight:500;font-size:17px;color:var(--ink);background:linear-gradient(var(--teal),var(--teal)) no-repeat 50% calc(100% - 8px)/0 1px;transition:background-size .35s ease,color .3s}
+.nav a:hover{background-size:calc(100% - 32px) 1px;color:var(--ink)}
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;cursor:pointer;position:relative;border-radius:50%}
+.burger i{position:absolute;inset-inline:13px;height:1.5px;background:var(--ink);transition:transform .3s,top .3s}
+.burger i:nth-child(1){top:19px}.burger i:nth-child(2){top:28px}
+.burger[aria-expanded=true] i:nth-child(1){top:23px;transform:rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){top:23px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:45;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:96px var(--pad) 48px;visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
+.menu.open{visibility:visible;opacity:1}
+.menu a{display:block;font-size:2.4rem;font-weight:250;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line-s)}
+@media (max-width:820px){.nav{display:none}.burger{display:block}}
+
+/* ---------- hero: statement with a waterline ---------- */
+.hero{padding:0;overflow-x:clip;background:#fff}
+.scene-box{position:relative}
+.ridge{position:absolute;inset-inline:0;bottom:0;width:100%;height:min(74%,330px);z-index:0;pointer-events:none}
+.scene{position:relative;z-index:1;width:min(1200px,100% - 2*var(--pad));margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:24px;padding-top:clamp(28px,5vw,64px)}
+.h1{font-size:clamp(2.3rem,1.15rem + 4.4vw,5.2rem);font-weight:200;line-height:1.1;color:var(--ink2);text-wrap:balance;padding-bottom:.14em;margin:0;max-width:none}
+.h1 b{font-weight:300;color:var(--ink);white-space:nowrap}.nw{white-space:nowrap}
+.bottles{--bw:clamp(210px,27vw,390px);display:flex;align-items:flex-end;margin-inline-end:calc(var(--bw) * -.3)}
+.bt{width:var(--bw);height:calc(var(--bw) * .91);overflow:hidden;flex:none}
+.bt + .bt{margin-inline-start:calc(var(--bw) * -.34)}
+.bt img{width:100%;height:auto;filter:brightness(1.07) contrast(1.06);-webkit-mask-image:radial-gradient(ellipse 62% 64% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 62% 64% at 50% 50%,#000 72%,transparent 100%)}
+.waterline{position:relative;z-index:2;height:1px;background:linear-gradient(90deg,transparent 0,rgba(73,73,73,.34) 6%,rgba(73,73,73,.34) 94%,transparent 100%)}
+.waterline::after{content:"";position:absolute;top:-1px;inset-inline-start:max(var(--pad),calc((100% - 1200px)/2));width:64px;height:3px;border-radius:2px;background:var(--teal)}
+.mirror{position:relative;height:clamp(104px,11.5vw,170px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 0,transparent 96%);mask-image:linear-gradient(#000 0,transparent 96%)}
+.mirror .scene{transform:scaleY(-1);opacity:.4;filter:url(#ripple) blur(.4px)}
+.mirror.settled .scene{filter:blur(.5px)}
+.mirror .ridge{top:0;bottom:auto;transform:scaleY(-1);opacity:.7}
+.mirror .h1{color:var(--ink2)}
+@media (prefers-reduced-motion:no-preference){
+  .mirror{animation:mir 2.2s .25s ease-out both}
+  @keyframes mir{from{opacity:0}to{opacity:1}}
+}
+.hero-info{width:min(1200px,100% - 2*var(--pad));margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);padding-block:36px clamp(72px,9vw,112px);align-items:start}
+.hero-info .lead{max-width:54ch;margin-bottom:1.4em}
+.trust li{position:relative;padding:13px 34px 13px 0;border-top:1px solid var(--line-s);font-size:18px;line-height:1.5}
+.trust li:last-child{border-bottom:1px solid var(--line-s)}
+.trust li::before{content:"";position:absolute;inset-inline-start:0;top:21px;width:11px;height:11px;border-radius:50%;border:1px solid var(--teal)}
+@media (max-width:820px){
+  .scene{grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .bottles{--bw:min(58vw,250px);margin-inline-end:0;justify-self:start}
+  .hero-info{grid-template-columns:minmax(0,1fr)}
+  .hero-info .btn{width:100%}
+}
+
+/* ---------- story ---------- */
+.story-grid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:clamp(40px,7vw,112px);align-items:start}
+.story-text p{max-width:58ch}
+.disc{font-style:italic;color:var(--ink2);padding-block:6px;border-block:1px solid var(--line-s);margin-block:1.6em 1.4em}
+.story-photo{position:sticky;top:104px}
+.ph{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:6px;padding:32px;color:var(--ink2);background:linear-gradient(65deg,#D8D8D8,#F8F8FA 48%,#DEDEE2);border:1px solid var(--line-s);border-radius:var(--r-l) var(--r-l) 0 0;border-bottom:0;text-wrap:balance}
+.ph-tall{aspect-ratio:4/5;max-height:640px;width:100%}
+.ph-wide{aspect-ratio:16/10;width:100%;border-radius:var(--r-m) var(--r-m) 0 0}
+.ph b{font-size:1.1rem;font-weight:600;color:var(--ink)}
+.ph span{font-size:16px;line-height:1.5;max-width:30ch}
+.ph-line{height:1px;background:linear-gradient(90deg,transparent,rgba(73,73,73,.4) 4%,rgba(73,73,73,.4) 96%,transparent);margin-inline:-12px}
+.ph-mirror{height:clamp(80px,10vw,128px);border-radius:var(--r-l) var(--r-l) 0 0;background:linear-gradient(65deg,#D8D8D8,#F8F8FA 48%,#DEDEE2);border:1px solid var(--line-s);border-bottom:0;transform:scaleY(-1);opacity:.55;filter:url(#still);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.ph-mirror.m-m{border-radius:var(--r-m) var(--r-m) 0 0;height:84px}
+@media (max-width:900px){.story-grid{grid-template-columns:minmax(0,1fr)}.story-photo{position:static}.ph-tall{aspect-ratio:5/4}}
+
+.kp{width:min(100%,354px);margin-inline-start:auto}.kp-img{width:100%;height:auto;border-radius:var(--r-l) var(--r-l) 0 0;display:block}.kp-m{height:110px;object-fit:cover;object-position:bottom;transform:scaleY(-1);opacity:.4;filter:url(#still);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);border-radius:0 0 0 0}
+/* ---------- what is ---------- */
+.what-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px}
+.what-cols>div{padding-inline:clamp(20px,3vw,44px)}
+.what-cols>div:first-child{padding-inline-start:0}
+.what-cols>div+div{border-inline-start:1px solid var(--line)}
+.what-cols p{max-width:44ch}
+.what-cols li{padding:12px 0;border-bottom:1px solid var(--line-s);line-height:1.55}
+.what-cols li:first-child{border-top:1px solid var(--line-s)}
+.what-link{margin-top:32px}
+@media (max-width:900px){.what-cols{grid-template-columns:minmax(0,1fr);margin-top:28px}.what-cols>div{padding-inline:0}.what-cols>div+div{border-inline-start:0;border-top:1px solid var(--line);margin-top:28px;padding-top:28px}}
+
+/* ---------- prepare ---------- */
+.prep-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,6vw,96px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.prep-head p{margin:0 0 .6em;font-size:1.1875rem}
+.prep-rows{border-bottom:1px solid var(--line)}
+.prep-rows li{display:grid;grid-template-columns:clamp(96px,17vw,240px) minmax(0,1fr);align-items:center;gap:20px;padding-block:clamp(26px,3.4vw,44px);border-top:1px solid var(--line)}
+.num{font-size:clamp(3.8rem,2rem + 6vw,7.5rem);font-weight:200;line-height:1;color:#858585;direction:ltr;text-align:start;font-variant-numeric:lining-nums}
+.prep-rows .tt{display:block;font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem);font-weight:500;line-height:1.3;margin-bottom:.3em}
+.prep-rows p{margin:0;max-width:60ch}
+.prep-end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end;margin-top:clamp(56px,7vw,96px)}
+@media (max-width:900px){.prep-head,.prep-end{grid-template-columns:minmax(0,1fr)}.prep-rows li{grid-template-columns:76px minmax(0,1fr);gap:12px}.num{font-size:3.4rem}}
+
+/* ---------- choose ---------- */
+.choose-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,8vw,128px);align-items:start}
+.sticky{position:sticky;top:112px}
+.crit-list{position:relative;border-inline-start:1px solid var(--line)}
+.crit{position:relative;padding:4px 40px 44px 0;padding-inline:44px 0}
+.crit:last-child{padding-bottom:4px}
+.crit::before{content:"";position:absolute;inset-inline-start:-6px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--white);border:1px solid var(--teal)}
+.crit p{margin:0;max-width:56ch}
+@media (max-width:900px){.choose-grid{grid-template-columns:minmax(0,1fr)}.sticky{position:static}}
+
+/* ---------- routine ---------- */
+.rt-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,88px);align-items:start;margin-top:40px}
+.types li{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:24px;padding-block:22px;border-top:1px solid var(--line)}
+.types li:last-child{border-bottom:1px solid var(--line)}
+.types .t3{font-size:1.2rem;margin:0}
+.types p{margin:0}
+.steps-card{background:#fff;border:1px solid var(--line-s);border-radius:var(--r-m);padding:clamp(24px,3vw,40px)}
+.steps{counter-reset:s;margin-top:8px}
+.steps li{counter-increment:s;position:relative;padding:12px 56px 12px 0;line-height:1.6}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-weight:300;font-size:1.15rem}
+.resp{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);padding:clamp(28px,4vw,52px);border:1px solid var(--line);border-radius:var(--r-l);background:#fff}
+.resp ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 40px}
+.resp li{padding-top:12px;border-top:1px solid var(--line-s);line-height:1.55}
+@media (max-width:900px){.rt-grid,.resp{grid-template-columns:minmax(0,1fr)}.types li{grid-template-columns:minmax(0,1fr);gap:4px}.resp ul{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- products ---------- */
+.prod-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,56px)}
+.prod-head .t2{margin:0}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(20px,3vw,48px)}
+.pcard{display:flex;flex-direction:column}
+.pimg{position:relative;display:block;margin-block:-4% -2%;--base:.9;--lift:1.07}
+.pimg img{width:100%;filter:brightness(var(--lift)) contrast(1.06);-webkit-mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 76%,transparent 100%);mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,#000 76%,transparent 100%)}
+.pimg::after{content:"";position:absolute;inset-inline:6%;top:calc(var(--base) * 100%);height:1px;background:linear-gradient(90deg,transparent,rgba(73,73,73,.42) 14%,rgba(73,73,73,.42) 86%,transparent)}
+.pname{font-size:1.25rem;font-weight:500;line-height:1.35;margin:10px 0 6px;text-wrap:balance}
+.pname a{text-decoration:none}
+.pname a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.pdesc{font-size:17px;color:var(--ink2);line-height:1.55;margin:0 0 16px;min-height:3.1em}
+.pfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto}
+.price{margin:0;font-size:2rem;font-weight:300;line-height:1.1;color:var(--ink)}
+.price small{display:block;font-size:15px;font-weight:400;color:var(--ink2);margin-top:4px}
+.price s{text-decoration-thickness:1px}
+@media (max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pgrid{gap:28px 14px}.pname{font-size:1.05rem}.pdesc{font-size:15.5px;min-height:0}.price{font-size:1.6rem}.pfoot .btn{width:100%}.pimg{margin-block:-6% -4%}}
+
+/* ---------- testimonials ---------- */
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);align-items:start;margin-top:clamp(32px,4vw,56px)}
+.qgrid figure{margin:0;border-top:1px solid var(--line);padding-top:20px}
+.qgrid figure:nth-child(2){margin-top:clamp(40px,7vw,104px)}
+.qgrid figure:nth-child(3){margin-top:clamp(20px,3.4vw,52px)}
+.qm{display:block;font-size:5rem;font-weight:200;line-height:.7;height:36px;color:#8f8f8f}
+.qgrid blockquote{margin:0}
+.qgrid blockquote p{font-size:clamp(1.3rem,1.05rem + .8vw,1.65rem);font-weight:350;line-height:1.5;margin:0;max-width:none;text-wrap:pretty}
+.qgrid figcaption{margin-top:20px;font-weight:500;color:var(--ink2)}
+.qnote{margin-top:clamp(40px,5vw,72px);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.qnote p{margin:0;font-style:italic;color:var(--ink2);max-width:62ch}
+@media (max-width:900px){.qgrid{grid-template-columns:minmax(0,1fr)}.qgrid figure:nth-child(n){margin-top:0}}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,7vw,112px);align-items:start}
+.fa{border-top:1px solid var(--line)}
+.fa:last-child{border-bottom:1px solid var(--line)}
+.fa h3{font-size:inherit}
+.fa-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;padding:18px 0;background:none;border:0;cursor:pointer;font:500 1.3rem/1.4 var(--f);color:var(--ink);text-align:start;text-wrap:balance}
+.fa-q:hover{color:#000}
+.fa-ic{position:relative;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line)}
+.fa-ic::before,.fa-ic::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .35s ease}
+.fa-ic::after{transform:translate(-50%,-50%) rotate(90deg)}
+.fa.open .fa-ic::after{transform:translate(-50%,-50%) rotate(0)}
+.fa.open .fa-ic{border-color:var(--teal)}
+.fa-p{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s ease,visibility 0s .45s}
+.fa.open .fa-p{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .45s ease,visibility 0s}
+.fa-p>div{overflow:hidden}
+.fa-p p{padding:0 0 22px;margin:0;max-width:62ch}
+.faq-more{margin-top:28px}
+@media (max-width:900px){.faq-grid{grid-template-columns:minmax(0,1fr)}.fa-q{font-size:1.15rem}}
+
+/* ---------- final CTA ---------- */
+.cta{--bg:#E8E8EC;background:var(--bg);padding-block:clamp(88px,11vw,152px)}
+.cta .t2{font-size:clamp(2.5rem,1.2rem + 4.6vw,5rem);font-weight:200;max-width:16ch;margin-bottom:.4em}
+.cta-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:end}
+.contact{border-top:1px solid var(--line)}
+.contact li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:1.15rem}
+.contact a{text-decoration:none}
+.contact a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+@media (max-width:900px){.cta-grid{grid-template-columns:minmax(0,1fr)}.cta .btn{width:100%}}
+
+/* ---------- footer ---------- */
+.ft{--bg:#494949;position:relative;background:var(--bg);color:#fff;padding-block:clamp(72px,8vw,104px) 40px;margin-top:0}
+.ft .rise .l{stroke:rgba(255,255,255,.4)}
+.ft-top{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.ft img{width:96px;height:96px}
+.ft h2{font-size:1rem;font-weight:600;margin:0 0 12px;color:#fff;letter-spacing:0}
+.ft ul li{padding:5px 0}
+.ft a{color:#fff;text-decoration:none;display:inline-block;min-height:32px}
+.ft a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.ft-bot{margin-top:56px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:15px}
+.ft-bot p{margin:0;max-width:none}
+@media (max-width:900px){.ft-top{grid-template-columns:minmax(0,1fr)}}
+
+/* sketch tag */
+.tag{position:fixed;inset-block-end:12px;inset-inline-end:12px;z-index:60;font-size:13px;line-height:1;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.94);border:1px solid var(--line);color:var(--ink2);pointer-events:none}
+
+@media (max-width:820px){:root{--gap:72px}body{font-size:18px}.t3{font-size:1.25rem}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG filters: rippled reflection (animated once, then still) + static soft ripple -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="ripple" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+    <feTurbulence id="rt" type="fractalNoise" baseFrequency="0.003 0.055" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap id="rd" in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="still" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.002 0.05" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<div class="tag" aria-hidden="true">סקיצה 1 - מי אגם</div>
+
+<header class="hd" id="hd">
+  <div class="wrap in">
+    <a class="brand" href="#top" aria-label="Silver Water"><img src="assets/logo.png" width="204" height="205" alt="Silver Water"></a>
+    <nav class="nav" aria-label="ראשי">
+      <a href="https://www.silverwater.co.il/החנות/">החנות</a>
+      <a href="https://www.silverwater.co.il/אודות/">אודות</a>
+      <a href="https://www.silverwater.co.il/לקוחות-מספרים/">לקוחות מספרים</a>
+      <a href="https://www.silverwater.co.il/צור-קשר/">צור קשר</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="תפריט"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="https://www.silverwater.co.il/החנות/">החנות</a>
+  <a href="https://www.silverwater.co.il/אודות/">אודות</a>
+  <a href="https://www.silverwater.co.il/לקוחות-מספרים/">לקוחות מספרים</a>
+  <a href="https://www.silverwater.co.il/צור-קשר/">צור קשר</a>
+</div>
+
+<main id="top">
+
+<!-- ===== 1. HERO ===== -->
+<section class="hero s-w" aria-labelledby="h1">
+  <div class="scene-box">
+    <svg class="ridge" viewBox="0 0 1440 330" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <g id="rg" fill="none" stroke="#A1A1A1" stroke-width="1">
+          <path vector-effect="non-scaling-stroke" stroke-opacity=".26" d="M0 270 L110 222 L196 246 L330 146 L424 198 L520 166 L640 252 L770 184 L890 100 L968 164 L1056 132 L1190 226 L1300 176 L1440 248"/>
+          <path vector-effect="non-scaling-stroke" stroke-opacity=".18" d="M0 288 L110 240 L196 264 L330 164 L424 216 L520 184 L640 270 L770 202 L890 118 L968 182 L1056 150 L1190 244 L1300 194 L1440 266"/>
+          <path vector-effect="non-scaling-stroke" stroke-opacity=".12" d="M0 306 L110 258 L196 282 L330 182 L424 234 L520 202 L640 288 L770 220 L890 136 L968 200 L1056 168 L1190 262 L1300 212 L1440 284"/>
+          <path vector-effect="non-scaling-stroke" stroke-opacity=".2" d="M0 214 L150 150 L260 182 L420 70 L520 130 L700 204 L820 122 L980 46 L1100 120 L1260 78 L1440 160"/>
+          <path vector-effect="non-scaling-stroke" stroke-opacity=".12" d="M0 232 L150 168 L260 200 L420 88 L520 148 L700 222 L820 140 L980 64 L1100 138 L1260 96 L1440 178"/>
+        </g>
+      </defs>
+      <use href="#rg"/>
+    </svg>
+    <div class="scene">
+      <h1 class="h1 rv" id="h1"><b>מי כסף קולואידים –</b> <span class="nw">מוכנים בקפידה,</span> <span class="nw">בידיים של משפחה</span></h1>
+      <div class="bottles rv" style="--d:150ms">
+        <div class="bt"><img src="assets/DrinkBottle250ML-2.jpg" width="1000" height="1000" alt="בקבוק מי כסף קולואידים 250 מ&quot;ל של Silver Water" fetchpriority="high"></div>
+        <div class="bt"><img src="assets/DrinkBottle500ML-3.jpg" width="1000" height="1000" alt="בקבוק מי כסף קולואידים 500 מ&quot;ל של Silver Water" fetchpriority="high"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="waterline" role="presentation"></div>
+
+  <!-- the reflection: a flipped copy, rippled once on load, then still -->
+  <div class="mirror" id="mirror" aria-hidden="true">
+    <svg class="ridge" viewBox="0 0 1440 330" preserveAspectRatio="none" focusable="false"><use href="#rg"/></svg>
+    <div class="scene">
+      <p class="h1"><b>מי כסף קולואידים –</b> <span class="nw">מוכנים בקפידה,</span> <span class="nw">בידיים של משפחה</span></p>
+      <div class="bottles">
+        <div class="bt"><img src="assets/DrinkBottle250ML-2.jpg" width="1000" height="1000" alt="" loading="lazy"></div>
+        <div class="bt"><img src="assets/DrinkBottle500ML-3.jpg" width="1000" height="1000" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-info">
+    <div class="rv">
+      <p class="lead">קוראים לי קרן. ביחד עם שמעון אנחנו מכינים בחיפה מי כסף קולואידים מכסף טהור <bdi>99.99%</bdi>, בקבוק אחרי בקבוק, בתשומת לב ובדיוק. כאן תמצאו מוצרים לשגרה בבית, ומישהי אמיתית שאפשר לדבר איתה.</p>
+      <div class="btns">
+        <a class="btn btn-p" href="https://www.silverwater.co.il/החנות/">לחנות מי הכסף</a>
+        <a class="btn" href="#story">הכירו את הסיפור שלנו</a>
+      </div>
+    </div>
+    <ul class="trust rv" style="--d:120ms" aria-label="למה אפשר לסמוך עלינו">
+      <li>סיפור אישי אמיתי, שמופיע כאן במילים שלנו</li>
+      <li>למעלה מ-<bdi>10</bdi> שנות ניסיון <mark class="todo">[לאישור קרן]</mark></li>
+      <li>ייצור משפחתי בחיפה, כסף טהור <bdi>99.99%</bdi></li>
+      <li>ליווי אישי לפני ואחרי הרכישה</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 2. STORY ===== -->
+<section class="s-p" id="story" aria-labelledby="story-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30 V60 H0Z"/><path class="l" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30"/></svg>
+  <div class="wrap story-grid">
+    <div class="story-text">
+      <h2 class="t2 rv" id="story-h">הסיפור שלי עם מי הכסף</h2>
+      <div class="rv">
+        <p>את מי הכסף לא פגשתי במעבדה. פגשתי אותם בחיים עצמם.</p>
+        <p>במשך שנים התמודדתי עם בעיה בריאותית עקשנית. ניסיתי עשרות דרכים, ולא מצאתי את מה שחיפשתי. הייתי סקפטית, ובגדול. ואז התחלתי להשתמש במי כסף, ובתוך ימים ספורים הרגשתי שינוי שלא ציפיתי לו. הספקנות התחלפה בהודיה, והרצון להעביר את הידע הזה הלאה הפך למה שמניע אותנו עד היום. <mark class="todo">[לאישור קרן: ניסוח החוויה האישית – ראו הערה 11 בסעיף "ניסוחים שרוככו"]</mark></p>
+        <p>אחר כך הגיע הרגע שהפך אותנו להורים שמחפשים אחרת. בננו חזר מהברית עם חום גבוה ונאלץ לשהות שבוע במיון, בטיפול אנטיביוטי אינטנסיבי. ידענו שאנחנו רוצים להכיר גם דרכים עדינות ופשוטות יותר לשמור על הבית ועל המשפחה, תמיד לצד הרופאים ולא במקומם. <mark class="todo">[לאישור: המשפט האחרון הוא הצעה שלי]</mark></p>
+        <p>במקביל, שמעון, שעובד כסופר סת"ם, חיפש דרכים לטהר את מי המקווה שבו הוא טובל לפני שהוא כותב שמות קדושים. החיפוש אחר מים נקיים הוביל אותו אל הכסף: חומר שהשתמשו בו כבר בימי קדם לשמירה על מים, ושנשכח עם השנים.</p>
+        <p>כך, משני כיוונים שונים, הגענו לאותו מקום. התחלנו ללמוד, לבדוק ולהתנסות. לאורך הדרך למדנו מה חשוב לנו באמת: כסף טהור, מים נקיים, ותהליך שאנחנו שולטים בו מההתחלה ועד הסוף. מתוך הלמידה הזו פיתחנו שיטה משלנו, והמשכנו לדייק אותה עם כל שנה שעברה.</p>
+        <p>היום, אחרי למעלה מ-<bdi>10</bdi> שנים, אנחנו משפחה בחיפה שמכינה מי כסף קולואידים. מי הכסף הם חלק מהבית שלנו ומהחיים שלנו, ואנחנו שמחים להכיר אותם גם לכם. אנחנו עסק משפחתי קטן, ולכן כשאתם כותבים לנו, עונים אנחנו.</p>
+        <p class="disc">אנחנו, קרן ושמעון פלר, איננו רופאים או מטפלים מוסמכים. המידע באתר אינו תחליף לייעוץ רפואי, והוא מבוסס על ניסיון אישי ומעשי של למעלה מ-<bdi>10</bdi> שנים.</p>
+        <div class="btns">
+          <a class="btn btn-p" href="https://www.silverwater.co.il/אודות/">לסיפור המלא שלנו</a>
+          <a class="btn" href="https://www.silverwater.co.il/צור-קשר/">דברו איתי</a>
+        </div>
+        <p style="margin-top:14px;font-size:16px"><mark class="todo">[להשלמה: קישור וואטסאפ]</mark></p>
+      </div>
+    </div>
+    <div class="story-photo rv" style="--d:140ms">
+      <div class="kp"><img class="kp-img" src="assets/keren-shimon-portrait-rect.jpg" width="354" height="372" alt="קרן פלר מחזיקה בקבוק מי כסף קולואידים של Silver Water" loading="lazy"><div class="ph-line" aria-hidden="true"></div><img class="kp-img kp-m" src="assets/keren-shimon-portrait-rect.jpg" width="354" height="372" alt="" aria-hidden="true" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. WHAT IS ===== -->
+<section class="s-w" id="what" aria-labelledby="what-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30 V60 H0Z"/><path class="l" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30"/></svg>
+  <div class="wrap">
+    <h2 class="t2 rv" id="what-h">מה זה מי כסף קולואידים?</h2>
+    <div class="what-cols">
+      <div class="rv">
+        <p>"קולואיד" הוא שם למצב שבו חלקיקים זעירים של חומר אחד מפוזרים בתוך נוזל אחר, ונשארים בו בלי לשקוע. חלב הוא דוגמה מוכרת. מי כסף קולואידים הם מים שבהם מפוזרים חלקיקי כסף זעירים, קטנים מכדי לראות אותם בעין.</p>
+      </div>
+      <div class="rv" style="--d:110ms">
+        <p>הכסף מוכר לאנשים כבר אלפי שנים. בעת העתיקה השתמשו בכלי כסף כדי לשמור על מים ואוכל לאורך זמן. <mark class="todo">[לאמת מקור היסטורי לפני פרסום]</mark> היום, בזכות שיטות הכנה מדויקות, אפשר להכין תמיסה צלולה ונקייה.</p>
+        <p>ובדיוק כאן נכנסת האיכות: מה טוהר הכסף, אילו מים משתמשים, ואיך מכינים אותם. אלה הדברים שאנחנו מקפידים עליהם, ועליהם אני רוצה לספר לכם.</p>
+      </div>
+      <div class="rv" style="--d:220ms">
+        <h3 class="t3">מה יש בבקבוק</h3>
+        <ul>
+          <li>כסף טהור <bdi>99.99%</bdi></li>
+          <li>מים מטוהרים <mark class="todo">[לאישור: בעמוד "אודות" ובעמוד הבלוג מדובר על מים מזוקקים / מים שעברו טיהור מעמיק – לאחד את הניסוח]</mark></li>
+          <li>בלי חומרים משמרים ובלי תוספים מלאכותיים <mark class="todo">[לאישור: כך כתוב באתר הנוכחי]</mark></li>
+        </ul>
+      </div>
+    </div>
+    <p class="what-link rv"><a class="tlink" href="https://www.silverwater.co.il/קולואידים-מה-זה-מדריך-בסיסי-להבנת-תמיס/">רוצים להבין לעומק? "קולואידים מה זה" – המדריך שלנו</a></p>
+  </div>
+</section>
+
+<!-- ===== 4. HOW WE PREPARE ===== -->
+<section class="s-p" id="prepare" aria-labelledby="prep-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30 V60 H0Z"/><path class="l" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30"/></svg>
+  <div class="wrap">
+    <div class="prep-head">
+      <h2 class="t2 rv" id="prep-h" style="margin:0">איך אנחנו מכינים את מי הכסף</h2>
+      <p class="rv" style="--d:100ms">אנחנו חברה משפחתית, ומכינים את המים בעצמנו. זה אומר שאנחנו מכירים כל שלב, ויכולים לענות לכם על כל שאלה עליו.</p>
+    </div>
+    <h3 class="t3 rv" style="margin-bottom:20px">ארבעה דברים שאנחנו מקפידים עליהם</h3>
+    <ol class="prep-rows">
+      <li class="rv"><span class="num" aria-hidden="true">01</span><div><strong class="tt">כסף טהור.</strong><p>אנחנו בוחרים בקפידה מוטות כסף ברמת טוהר של <bdi>99.99%</bdi>. תכשיטי כסף רגילים, למשל, עשויים בדרך כלל מסגסוגת שיש בה גם מתכות אחרות.</p></div></li>
+      <li class="rv"><span class="num" aria-hidden="true">02</span><div><strong class="tt">מים נקיים.</strong><p>אנחנו משתמשים במים שעברו טיהור מעמיק, כדי שהכסף יפגוש מים נקיים בלבד.</p></div></li>
+      <li class="rv"><span class="num" aria-hidden="true">03</span><div><strong class="tt">קצב וסבלנות.</strong><p>אנחנו עובדים בתהליך מבוקר, בקצב איטי ובתנאים קבועים. זה מה שמאפשר לנו לשמור על אותה רמה מבקבוק לבקבוק.</p></div></li>
+      <li class="rv"><span class="num" aria-hidden="true">04</span><div><strong class="tt">שיטה שלנו.</strong><p>השיטה שאנחנו עובדים בה פותחה מתוך למידה, בדיקה והתנסות לאורך שנים. <mark class="todo">[להשלמה: 2–3 משפטים של קרן על השיטה, בלי פרטים שהיא לא רוצה לחשוף]</mark></p></div></li>
+    </ol>
+    <div class="prep-end">
+      <div class="rv">
+        <h3 class="t3">מה חשוב לנו בסוף</h3>
+        <p>כל מוצר שיוצא מאיתנו מיוצר בתשומת לב, באכפתיות ובסטנדרט שאנחנו עומדים מאחוריו בלב שלם. זה מה שהיינו רוצים לקבל גם אנחנו.</p>
+        <a class="tlink" href="https://www.silverwater.co.il/מי-כסף-טהורים-מה-חשוב-לדעת-על-ריכוז-הכס/">עוד על טוהר הכסף ואיכות המים</a>
+      </div>
+      <div class="rv" style="--d:120ms">
+        <div class="ph ph-wide" role="img" aria-label="הכנת מי כסף קולואידים מכסף טהור ב-Silver Water">
+          <b><mark class="todo">[להשלמה: צילום אמיתי]</mark></b>
+          <span>תהליך ההכנה, בקבוקים, אריזה</span>
+        </div>
+        <div class="ph-line" aria-hidden="true"></div>
+        <div class="ph-mirror m-m" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. HOW TO CHOOSE ===== -->
+<section class="s-w" id="choose" aria-labelledby="choose-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30 V60 H0Z"/><path class="l" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30"/></svg>
+  <div class="wrap choose-grid">
+    <div class="sticky">
+      <h2 class="t2 rv" id="choose-h">איך בוחרים מי כסף איכותיים?</h2>
+      <p class="rv" style="--d:100ms">לא כל מי כסף נולדו שווים. הנה מה שכדאי לבדוק לפני שקונים, מכל מותג, גם מאיתנו:</p>
+      <div class="btns rv" style="--d:180ms"><a class="btn btn-p" href="https://www.silverwater.co.il/צור-קשר/">שאלות? דברו איתי</a></div>
+      <p class="rv" style="--d:240ms;margin-top:12px"><a class="tlink" href="https://www.silverwater.co.il/מי-כסף-למכירה-אילו-פרטים-חשוב-לבדוק-לפנ/">המדריך המלא: "מי כסף למכירה – אילו פרטים חשוב לבדוק"</a></p>
+    </div>
+    <div class="crit-list">
+      <article class="crit rv">
+        <h3 class="t3">מי עומד מאחורי המוצר?</h3>
+        <p>יש הבדל בין מי שמכין את המים בעצמו לבין מי שקונה מוצר מוכן ומדביק עליו תווית. מי שמכיר את התהליך מקרוב יכול לענות על שאלות ולהסביר החלטות. אצלנו, מאחורי המוצר עומדת משפחה.</p>
+      </article>
+      <article class="crit rv">
+        <h3 class="t3">מה כתוב על התווית?</h3>
+        <p>חפשו רשימת רכיבים מלאה, נפח, והוראות שימוש ואחסון. רשימה קצרה וברורה, מים וכסף, היא סימן טוב.</p>
+      </article>
+      <article class="crit rv">
+        <h3 class="t3">איך נראים המים?</h3>
+        <p>מי כסף קולואידים אמורים להיות שקופים או בגוון עדין מאוד, בלי משקע בתחתית ובלי עכירות. גוון כהה או עכור יכול להעיד שהמוצר פחות אחיד. זה לא תחליף לשיחה עם מי שמכין את המים, אבל זו בדיקה פשוטה שאפשר לעשות בעצמכם.</p>
+      </article>
+      <article class="crit rv">
+        <h3 class="t3">באיזה בקבוק הם מגיעים?</h3>
+        <p>בקבוק זכוכית כהה מגן על התוכן מפני אור. <mark class="todo">[לאישור קרן: האם הבקבוקים שלכם מזכוכית כהה?]</mark></p>
+      </article>
+      <article class="crit rv">
+        <h3 class="t3">האם יש עם מי לדבר?</h3>
+        <p>רוב האנשים שקונים מי כסף בפעם הראשונה יוצאים עם שאלות. מוכר שזמין לשאלות גם אחרי הקנייה נותן לכם ערך שחורג מהבקבוק. אצלנו עונה קרן בעצמה.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. ROUTINE ===== -->
+<section class="s-p" id="routine" aria-labelledby="rt-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30 V60 H0Z"/><path class="l" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30"/></svg>
+  <div class="wrap">
+    <h2 class="t2 rv" id="rt-h" style="max-width:22ch">מי כסף בשגרה: איזה מוצר מתאים לכם?</h2>
+    <p class="rv lead" style="--d:100ms;max-width:60ch">לקוחות שלנו משלבים מי כסף בבית בדרכים שונות. לכל צורה יש מוצר משלה, והבחירה היא עניין של נוחות והעדפה:</p>
+    <div class="rt-grid">
+      <ul class="types">
+        <li class="rv"><h3 class="t3">בקבוק לשתייה (<bdi>250</bdi> מ"ל / <bdi>500</bdi> מ"ל)</h3><p>הבחירה הנפוצה לשימוש שוטף בבית. <bdi>250</bdi> מ"ל נוח לשימוש אישי, <bdi>500</bdi> מ"ל מתאים למי שכבר מכיר את המוצר.</p></li>
+        <li class="rv"><h3 class="t3">ספריי <bdi>100</bdi> מ"ל</h3><p>לשימוש חיצוני בלבד, קל ונוח לשאת בתיק או בנסיעה.</p></li>
+        <li class="rv"><h3 class="t3">טפטפת <bdi>50</bdi> מ"ל</h3><p>בקבוקון קטן ומדויק למינון נוח.</p></li>
+        <li class="rv"><h3 class="t3">מארזים משפחתיים</h3><p>כמה מוצרים יחד, במחיר משתלם יותר מרכישה נפרדת. מתאים למשפחות שרוצות להחזיק כמה צורות בבית.</p></li>
+      </ul>
+      <div class="steps-card rv" style="--d:120ms">
+        <h3 class="t3">איך מתחילים?</h3>
+        <ol class="steps">
+          <li>בוחרים מוצר אחד שמתאים לשגרה שלכם. לא בטוחים? כתבו לי ואעזור לבחור.</li>
+          <li>קוראים את ההוראות שעל המוצר ומשתמשים לפיהן.</li>
+          <li>שומרים את הבקבוק במקום מוצל, בטמפרטורת החדר, הרחק מאור שמש ישיר. אין צורך במקרר.</li>
+          <li>אם עולה שאלה, אנחנו כאן. אפשר לכתוב או להתקשר.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="resp rv">
+      <h3 class="t3">שימוש אחראי</h3>
+      <ul>
+        <li>יש להשתמש לפי ההנחיות המצורפות לכל מוצר.</li>
+        <li>מי כסף אינם תחליף לטיפול רפואי או לייעוץ של רופא.</li>
+        <li>בהריון, בהנקה, לתינוקות, במצב רפואי קיים או בנטילת תרופות, מומלץ להתייעץ עם רופא לפני השימוש.</li>
+        <li>שימוש מוגזם אינו מומלץ.</li>
+      </ul>
+    </div>
+    <div class="btns rv" style="margin-top:40px;align-items:center">
+      <a class="btn btn-p" href="https://www.silverwater.co.il/החנות/">לחנות</a>
+      <a class="btn" href="https://www.silverwater.co.il/חבילות-וטיפולים/">לחבילות והדרכה אישית</a>
+      <mark class="todo">[לאישור: לשנות את שם העמוד ל"חבילות ומארזים" – "טיפולים" הוא מונח רפואי]</mark>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. PRODUCTS ===== -->
+<section class="s-w" id="products" aria-labelledby="prod-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30 V60 H0Z"/><path class="l" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30"/></svg>
+  <div class="wrap">
+    <div class="prod-head">
+      <h2 class="t2 rv" id="prod-h">המוצרים שלנו</h2>
+      <a class="btn rv" href="https://www.silverwater.co.il/החנות/">לכל המוצרים</a>
+    </div>
+    <ul class="pgrid">
+      <li class="pcard rv">
+        <a class="pimg" href="https://www.silverwater.co.il/product/מי-כסף-קולואידים-לשתייה-לריפוי-טבעי-וי/" style="--base:.9;--lift:1.07"><img src="assets/DrinkBottle250ML-2.jpg" width="1000" height="1000" alt="בקבוק מי כסף קולואידים 250 מ&quot;ל של Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/מי-כסף-קולואידים-לשתייה-לריפוי-טבעי-וי/">בקבוק מי כסף קולואידים <bdi>250</bdi> מ"ל</a></h3>
+        <p class="pdesc"><bdi>250</bdi> מ"ל נוח לשימוש אישי.</p>
+        <div class="pfoot"><p class="price"><bdi>₪130</bdi></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+      <li class="pcard rv" style="--d:100ms">
+        <a class="pimg" href="https://www.silverwater.co.il/product/מי-כסף-לשתייה-לריפוי-טבעי-ויעיל-של-הגוף/" style="--base:.9;--lift:1.07"><img src="assets/DrinkBottle500ML-3.jpg" width="1000" height="1000" alt="בקבוק מי כסף קולואידים 500 מ&quot;ל של Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/מי-כסף-לשתייה-לריפוי-טבעי-ויעיל-של-הגוף/">בקבוק מי כסף קולואידים <bdi>500</bdi> מ"ל</a></h3>
+        <p class="pdesc"><bdi>500</bdi> מ"ל מתאים למי שכבר מכיר את המוצר.</p>
+        <div class="pfoot"><p class="price"><bdi>₪260</bdi></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+      <li class="pcard rv" style="--d:200ms">
+        <a class="pimg" href="https://www.silverwater.co.il/product/ספריי-מי-כסף-100-מל/" style="--base:.905;--lift:1.09"><img src="assets/packageSpray100ml-2.jpg" width="1000" height="1000" alt="ספריי מי כסף קולואידים 100 מ&quot;ל של Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/ספריי-מי-כסף-100-מל/">ספריי מי כסף <bdi>100</bdi> מ"ל</a></h3>
+        <p class="pdesc">לשימוש חיצוני בלבד, קל ונוח לשאת בתיק או בנסיעה.</p>
+        <div class="pfoot"><p class="price"><bdi>₪130</bdi></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+      <li class="pcard rv">
+        <a class="pimg" href="https://www.silverwater.co.il/product/טפטפת-מי-כסף-קולואידים-50-מל/" style="--base:.885;--lift:1.07"><img src="assets/tiftuf50ml-1.jpg" width="1000" height="1000" alt="טפטפת מי כסף קולואידים 50 מ&quot;ל של Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/טפטפת-מי-כסף-קולואידים-50-מל/">טפטפת מי כסף קולואידים <bdi>50</bdi> מ"ל</a></h3>
+        <p class="pdesc">בקבוקון קטן ומדויק למינון נוח.</p>
+        <div class="pfoot"><p class="price"><bdi>₪101</bdi></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+      <li class="pcard rv" style="--d:100ms">
+        <a class="pimg" href="https://www.silverwater.co.il/product/מארז-משפחתי-מארז-מי-כסף-פתרון-טבעי-לב/" style="--base:.875;--lift:1.09"><img src="assets/FamilyPackageSmall.jpg" width="1000" height="1000" alt="מארז משפחתי קטן של מי כסף קולואידים Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/מארז-משפחתי-מארז-מי-כסף-פתרון-טבעי-לב/">מארז משפחתי קטן</a></h3>
+        <p class="pdesc">כמה מוצרים יחד, במחיר משתלם יותר מרכישה נפרדת.</p>
+        <div class="pfoot"><p class="price"><bdi>₪265</bdi><small>במקום <s><bdi>₪332</bdi></s></small></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+      <li class="pcard rv" style="--d:200ms">
+        <a class="pimg" href="https://www.silverwater.co.il/product/מארז-משפחתי-מיוחד-מארז-מי-כסף-מושלם-לב/" style="--base:.875;--lift:1.09"><img src="assets/packageBig.jpg" width="1000" height="1000" alt="מארז משפחתי גדול של מי כסף קולואידים Silver Water" loading="lazy"></a>
+        <h3 class="pname"><a href="https://www.silverwater.co.il/product/מארז-משפחתי-מיוחד-מארז-מי-כסף-מושלם-לב/">מארז משפחתי גדול</a></h3>
+        <p class="pdesc">מתאים למשפחות שרוצות להחזיק כמה צורות בבית.</p>
+        <div class="pfoot"><p class="price"><bdi>₪369</bdi><small>במקום <s><bdi>₪462</bdi></s></small></p><button class="btn btn-sm" type="button">הוספה לסל</button></div>
+      </li>
+    </ul>
+    <p style="margin:36px 0 0;font-size:15px"><mark class="todo">[המחירים נכונים ל-7.12.2026 – לוודא לפני עלייה לאוויר]</mark></p>
+  </div>
+</section>
+
+<!-- ===== 8. TESTIMONIALS ===== -->
+<section class="s-p" id="reviews" aria-labelledby="rev-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30 V60 H0Z"/><path class="l" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30"/></svg>
+  <div class="wrap">
+    <h2 class="t2 rv" id="rev-h">מה אומרים הלקוחות שלנו</h2>
+    <div class="qgrid">
+      <figure class="rv">
+        <span class="qm" aria-hidden="true">&ldquo;</span>
+        <blockquote><p>לא האמנתי עד שניסיתי. מי הכסף פשוט נכנסו אלינו הביתה ונשארו. זה אחד הדברים שאני אוהבת שיש לי תמיד בהישג יד, טבעי, פשוט, עדין, ועם תחושה של הרבה אחריות ומודעות מאחורי ההכנה.</p></blockquote>
+        <figcaption>- רחל</figcaption>
+      </figure>
+      <figure class="rv" style="--d:120ms">
+        <span class="qm" aria-hidden="true">&ldquo;</span>
+        <blockquote><p>מי הכסף הפכו להיות חלק מהשגרה שלנו. אני אוהבת שיש לי בבית בקבוק לשתייה, ספריי וטפטפת, וכל אחד מהם נותן מענה אחר. התחושה היא שיש לי כלי פשוט ונקי שאני יכולה להיעזר בו לפי הצורך, בלי להסתבך.</p></blockquote>
+        <figcaption>- שרה</figcaption>
+      </figure>
+      <figure class="rv" style="--d:240ms">
+        <span class="qm" aria-hidden="true">&ldquo;</span>
+        <blockquote><p>מעבר למוצר עצמו, מה שריגש אותי במיוחד הוא ההיכרות עם משפחת פלר והמודעות, האהבה והמסירות שבה הם מכינים את המים.</p></blockquote>
+        <figcaption>- נעמי</figcaption>
+      </figure>
+    </div>
+    <div class="qnote rv">
+      <p>"החוויות הן סיפורים אישיים, אינן המלצה רפואית ואינן תחליף לייעוץ מקצועי. כל אדם מגיב אחרת."</p>
+      <a class="btn" href="https://www.silverwater.co.il/לקוחות-מספרים/">לכל הסיפורים</a>
+    </div>
+    <p style="margin:24px 0 0;font-size:15px"><mark class="todo">[לאישור: שהלקוחות הסכימו להצגה גם בעמוד הבית]</mark></p>
+  </div>
+</section>
+
+<!-- ===== 9. FAQ ===== -->
+<section class="s-w" id="faq" aria-labelledby="faq-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30 V60 H0Z"/><path class="l" d="M0 30 C300 50 600 8 900 34 S1260 52 1440 30"/></svg>
+  <div class="wrap faq-grid">
+    <div class="sticky">
+      <h2 class="t2 rv" id="faq-h">שאלות נפוצות על מי כסף</h2>
+      <p class="faq-more rv" style="--d:100ms"><a class="tlink" href="https://www.silverwater.co.il/שאלות-ותשובות/">עוד שאלות ותשובות</a></p>
+    </div>
+    <div class="faq-list rv" style="--d:100ms">
+      <div class="fa open">
+        <h3><button class="fa-q" type="button" id="q1" aria-expanded="true" aria-controls="a1"><span>מה זה מי כסף קולואידים?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a1" role="region" aria-labelledby="q1"><div><p>מים שבהם מפוזרים חלקיקי כסף זעירים, שנשארים מפוזרים בלי לשקוע. אצלנו הם מוכנים ממוטות כסף טהור <bdi>99.99%</bdi>.</p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q2" aria-expanded="false" aria-controls="a2"><span>ממה מיוצרים מי הכסף של <bdi>Silver Water</bdi>?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a2" role="region" aria-labelledby="q2"><div><p>מכסף טהור <bdi>99.99%</bdi> ומים מטוהרים, בלי חומרים משמרים ובלי תוספים מלאכותיים. <mark class="todo">[לאישור: ניסוח סוג המים]</mark></p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q3" aria-expanded="false" aria-controls="a3"><span>מי מכין את מי הכסף?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a3" role="region" aria-labelledby="q3"><div><p>אנחנו, קרן ושמעון פלר. אנחנו משפחה בחיפה, ומכינים את המים בעצמנו, בשיטה שפיתחנו לאורך שנים. <mark class="todo">[לאישור שמעון/קרן]</mark></p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q4" aria-expanded="false" aria-controls="a4"><span>איך יודעים אם מי כסף הם איכותיים?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a4" role="region" aria-labelledby="q4"><div><p>כדאי לבדוק מי עומד מאחורי המוצר, מה כתוב על התווית, איך נראים המים (שקופים או בגוון עדין, בלי משקע), ובאיזה בקבוק הם מגיעים. עוד חשוב: שיש עם מי לדבר.</p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q5" aria-expanded="false" aria-controls="a5"><span>אילו מוצרים יש ואיך בוחרים?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a5" role="region" aria-labelledby="q5"><div><p>בקבוקי שתייה בגודל <bdi>250</bdi> ו-<bdi>500</bdi> מ"ל, ספריי <bdi>100</bdi> מ"ל לשימוש חיצוני, טפטפת <bdi>50</bdi> מ"ל ומארזים משפחתיים. לא בטוחים מה מתאים? כתבו לי ואעזור לבחור.</p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q6" aria-expanded="false" aria-controls="a6"><span>איך שומרים על מי הכסף בבית?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a6" role="region" aria-labelledby="q6"><div><p>במקום מוצל, בטמפרטורת החדר, הרחק מאור שמש ישיר. אין צורך במקרר. <mark class="todo">[לאישור קרן]</mark></p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q7" aria-expanded="false" aria-controls="a7"><span>האם יש ליווי אחרי הקנייה?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a7" role="region" aria-labelledby="q7"><div><p>כן. אנחנו מלווים כל לקוח גם אחרי הרכישה, ועונים לשאלות על המוצרים ועל השימוש. <mark class="todo">[לאישור: "כל לקוח" – כך כתוב במאמר הבלוג שלכם]</mark></p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q8" aria-expanded="false" aria-controls="a8"><span>האם יש דברים שחשוב לדעת לפני השימוש?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a8" role="region" aria-labelledby="q8"><div><p>כן. יש להשתמש לפי ההנחיות המצורפות למוצר. מי כסף אינם תחליף לטיפול או לייעוץ רפואי. בהריון, בהנקה, לתינוקות, במצב רפואי קיים או בנטילת תרופות, מומלץ להתייעץ עם רופא.</p></div></div>
+      </div>
+      <div class="fa">
+        <h3><button class="fa-q" type="button" id="q9" aria-expanded="false" aria-controls="a9"><span>איפה קונים ואיך מקבלים את ההזמנה?</span><span class="fa-ic" aria-hidden="true"></span></button></h3>
+        <div class="fa-p" id="a9" role="region" aria-labelledby="q9"><div><p>דרך החנות באתר. <mark class="todo">[להשלמה: אזורי משלוח, זמני אספקה, עלות, איסוף עצמי מחיפה?]</mark></p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. FINAL CTA ===== -->
+<section class="cta" id="contact" aria-labelledby="cta-h">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30 V60 H0Z"/><path class="l" d="M0 30 C200 12 520 44 800 24 S1240 44 1440 30"/></svg>
+  <div class="wrap cta-grid">
+    <div>
+      <h2 class="t2 rv" id="cta-h">מוזמנים להכיר את מי הכסף של <bdi>Silver Water</bdi></h2>
+      <p class="rv lead" style="--d:100ms">אם הגעתם עד לכאן, כנראה שגם אתם מחפשים משהו פשוט, נקי ואמין. מוזמנים להצטרף ללקוחות שכבר הכירו את מי הכסף שלנו. <mark class="todo">[לאישור: "עשרות לקוחות מרוצים" – רק אם המספר נכון, או לנסח בלי מספר]</mark></p>
+      <p class="rv lead" style="--d:160ms">יש לכם שאלה? אפשר לכתוב לי ואענה אישית.</p>
+      <div class="btns rv" style="--d:220ms;align-items:center">
+        <a class="btn btn-p" href="https://www.silverwater.co.il/החנות/">לחנות</a>
+        <a class="btn" href="https://www.silverwater.co.il/צור-קשר/">שלחו לי הודעה</a>
+        <a class="btn" href="#">וואטסאפ <mark class="todo">[להשלמה: קישור]</mark></a>
+      </div>
+    </div>
+    <ul class="contact rv" style="--d:160ms" aria-label="פרטי קשר">
+      <li><span>חיפה</span></li>
+      <li><a href="tel:0528169191"><bdi dir="ltr">052-816-9191</bdi></a></li>
+      <li><a href="mailto:kerenfeller@gmail.com"><bdi dir="ltr">kerenfeller@gmail.com</bdi></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="ft">
+  <svg class="rise" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="f" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30 V60 H0Z"/><path class="l" d="M0 30 C240 6 480 54 720 30 S1200 6 1440 30"/></svg>
+  <div class="wrap">
+    <div class="ft-top">
+      <img src="assets/logo.png" width="204" height="205" alt="Silver Water">
+      <div>
+        <h2>צור קשר</h2>
+        <ul>
+          <li>חיפה</li>
+          <li><a href="tel:0528169191"><bdi dir="ltr">052-816-9191</bdi></a></li>
+          <li><a href="mailto:kerenfeller@gmail.com"><bdi dir="ltr">kerenfeller@gmail.com</bdi></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>באתר</h2>
+        <ul>
+          <li><a href="https://www.silverwater.co.il/החנות/">החנות</a></li>
+          <li><a href="https://www.silverwater.co.il/אודות/">אודות</a></li>
+          <li><a href="https://www.silverwater.co.il/לקוחות-מספרים/">לקוחות מספרים</a></li>
+          <li><a href="https://www.facebook.com/kandsproducts/" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/kerensilver2021" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot"><p>Silver Water</p></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var de=document.documentElement; de.classList.add('js');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* gentle reveals, once */
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if(rm||!('IntersectionObserver' in window)){
+    els.forEach(function(e){e.classList.add('in')});
+  }else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{rootMargin:'0px 0px -6% 0px',threshold:.06});
+    els.forEach(function(e){io.observe(e)});
+  }
+
+  /* signature moment: the reflection settles from a ripple into stillness (once) */
+  var rt=document.getElementById('rt'), rd=document.getElementById('rd'), mir=document.getElementById('mirror');
+  function settle(){mir.classList.add('settled');}
+  if(rm||!rt||!rd){ settle(); }
+  else{
+    var t0=null, D=5200;
+    (function f(ts){
+      if(t0===null)t0=ts;
+      var p=Math.min(1,(ts-t0)/D), amp=Math.pow(1-p,2.4);
+      rd.setAttribute('scale',(26*amp).toFixed(2));
+      var fy=0.055+0.016*Math.sin((ts-t0)/420)*amp;
+      rt.setAttribute('baseFrequency','0.003 '+fy.toFixed(4));
+      if(p<1){requestAnimationFrame(f)}else{settle()}
+    })(performance.now());
+  }
+
+  /* header hairline */
+  var hd=document.getElementById('hd');
+  function onS(){hd.classList.toggle('sc',window.scrollY>8)}
+  window.addEventListener('scroll',onS,{passive:true}); onS();
+
+  /* mobile menu */
+  var b=document.getElementById('burger'), m=document.getElementById('menu');
+  function setMenu(o){b.setAttribute('aria-expanded',o);m.classList.toggle('open',o);m.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':'';}
+  b.addEventListener('click',function(){setMenu(b.getAttribute('aria-expanded')!=='true')});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+  window.addEventListener('resize',function(){if(window.innerWidth>820)setMenu(false)});
+
+  /* FAQ accordion */
+  [].forEach.call(document.querySelectorAll('.fa-q'),function(q){
+    q.addEventListener('click',function(){var o=q.getAttribute('aria-expanded')!=='true';q.setAttribute('aria-expanded',o);q.parentNode.parentNode.classList.toggle('open',o)});
+  });
+})();
+</script>
+</body>
+</html>
